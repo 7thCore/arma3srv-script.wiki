@@ -26,7 +26,7 @@ SteamCMD is a dependancy of my packages, so if you want to install with the pack
 # Install packages for manual installation
 
 ```
-sudo pacman -Syu bash coreutils sudo grep sed awk curl rsync findutils unzip p7zip wget tmux postfix zip jq samba
+sudo pacman -Sy bash coreutils sudo grep sed awk curl rsync wget findutils tmux jq zip unzip p7zip postfix
 ```
 
 -------------------------

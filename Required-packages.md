@@ -6,20 +6,36 @@ Install these packages if you're doing a manual instalaltion. Instructions are d
 
 -------------------------
 
-- rsync
+- bash
 
-- tmux
+- coreutils
 
-- steamcmd
+- grep
+
+- sed
+
+- awk
 
 - curl
 
+- rsync
+
 - wget
+
+- findutils
+
+- tmux
 
 - jq
 
-- postfix (optional for email notifications. When asked for configuration type you can select no configuration)
+- zip
 
-- zip (optional but required if using the email feature)
+- unzip
+
+- p7zip
+
+- postfix
+
+- steamcmd
 
 -------------------------

@@ -5,7 +5,7 @@ Log in to your server with ssh and execute:
 git clone https://github.com/7thCore/arma3srv-script
 ```
 
-Copy the two arma3srv scripts to /usr/bin
+Copy the arma3srv script to /usr/bin
 
 ```
 cp ./arma3srv-script.bash /usr/bin/arma3srv-script
